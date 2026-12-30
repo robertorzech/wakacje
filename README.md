@@ -4,10 +4,8 @@ Domowy budżet na telefon: wpisujesz „paliwo 200 zł” albo robisz zdjęcie p
 
 To repozytorium jest publiczne i zawiera **tylko kod**. Wydatki są w telefonie, a po włączeniu synchronizacji także w osobnym, prywatnym repozytorium.
 
-## Publikacja
-
-Settings → Pages → Source: **Deploy from a branch** → wybierz gałąź z kodem i folder `/ (root)` → Save.
-Strona działa pod `https://robertorzech.github.io/wakacje/`. Nie ma kroku budowania.
+> **Aplikacja działa pod adresem https://robertorzech.github.io/kalorie/kasa/** i jest rozwijana w repo
+> [`kalorie`](https://github.com/robertorzech/kalorie), w katalogu `kasa/`. Tutaj jest jej pierwsza wersja; Pages w tym repo nie trzeba włączać.
 
 ## Ikona na ekranie głównym
 
