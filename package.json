@@ -1,0 +1,13 @@
+{
+  "name": "grosz-do-grosza",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "python3 -m http.server 8080",
+    "build:vendor": "echo \"export { default } from '@anthropic-ai/sdk'\" | esbuild --bundle --minify --format=esm --platform=browser --target=es2022 --legal-comments=inline --outfile=vendor/anthropic.js"
+  },
+  "devDependencies": {
+    "@anthropic-ai/sdk": "1.25.0",
+    "esbuild": "0.25.0"
+  }
+}

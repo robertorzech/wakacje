@@ -1,0 +1,4 @@
+node_modules/
+package-lock.json
+grosz-kopia*.json
+grosz.json
